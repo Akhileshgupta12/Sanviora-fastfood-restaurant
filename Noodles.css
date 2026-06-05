@@ -1,0 +1,444 @@
+*{
+    margin:0;
+    padding:0;
+    font-family:  sans-serif;
+    box-sizing: border-box;
+}
+.logo {
+    background-color: rgb(214, 244, 225);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+.logo img {
+    height: 100px;
+    width: 100px;
+    margin-right: 15px;
+    border-radius: 20px;
+}
+h1{
+    text-align: center;
+    color: green;
+    padding: 20px;
+    font-size: 50px;
+    text-shadow: 2px 2px 2px  rgb(248, 102, 102);
+}
+
+nav{
+    background-color: lime;
+    /* display: grid; */
+    place-items: center;
+}
+nav ul{
+    list-style-type: none;
+}
+nav ul li{
+      display: inline-block;  
+    padding: 20px;
+    text-decoration: none;
+    color: #000;
+    transition: 2s ease-in;
+    font-size: 20px;
+
+}
+nav ul a:hover{
+    background-color:rgb(44, 128, 44);
+    color:rgb(173, 38, 38);
+}
+
+h2{
+    text-align: center;
+    text-transform: capitalize;
+    text-shadow: 2px 2px 2px yellowgreen;
+}
+.food-container {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    text-decoration: none;
+    gap: 40px; /* Boxes ke beech gap */
+    justify-content: center; /* Center me rakhne ke liye */
+    margin-top: 25px;
+    margin-left: 150px;
+}
+
+.food-box {
+    padding: 10px 20px;
+    border: 2px solid #000; /* Border dene ke liye */
+    border-radius: 5px; /* Corners thoda rounded karne ke liye */
+    text-align: center;
+    width: 200px; /* Box ka width set karne ke liye */
+    font-weight: bold;
+}
+
+.veg {
+    background-color: lightgreen;   
+}
+.veg:hover{
+    transition: 2s ease-in;
+    transform:scale(1.19);
+}
+
+.non-veg {
+    background-color: lightcoral;
+}
+.non-veg:hover{
+    transition: 2s ease-in;
+    transform:scale(1.19);
+}
+.price{
+    display: block;
+    text-align: center;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.abhi{
+    font-size: 23px;
+    text-transform: capitalize;
+    margin-top: 15px;
+    margin-left: 20px;
+    text-shadow: 1px 1px 1px green;
+}
+.Noodles{
+    font-size: 35px;
+    text-transform: capitalize;
+    margin-top: 15px;
+    margin-left: 20px;
+    text-shadow: 1px 1px 1px rgb(213, 157, 14);
+    text-align: center;
+    font-weight: bold;
+}
+.items{
+    display:grid ; 
+    grid-template-columns: repeat(3,1fr);
+    padding: 30px 20px;
+    grid-row-gap:30px;
+    grid-column-gap:20px;
+}
+.hello img{
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+      cursor:pointer;
+      transition:0.2s ease;
+
+}
+.hello img:hover{
+    transform:scale(1.04);
+
+}
+.hello h3{
+    padding: 5px;
+    text-align: center;
+}
+.hello button{
+    padding: 5px 30px;
+    border: none;
+    outline: none;
+    background-color: rgb(3, 129, 3);
+    color: white;
+    cursor:pointer;
+    border-radius: 4px;
+    font-size:20px ;
+    display:block;
+    margin: 0 auto;
+transition:0.2s all ;
+}
+.item button:hover{
+    transform:scale(1.08);
+}
+@media screen and(max-width:100px){
+    .items{
+         grid-template-columns: repeat(2,1fr);
+    } 
+}
+
+.booking{
+  display: grid; 
+  grid-template-columns: repeat(3,1fr); 
+  padding: 30px 20px; 
+ grid-row-gap:30px;
+ grid-column-gap:20px;
+}
+.table img{
+    width: 100%;
+    height: 200px;
+    /* object-fit: cover; */
+    cursor:pointer; 
+    transition:0.2s ease;
+    margin-top: 20px;
+}
+.table button{
+    padding: 5px 30px;
+    border: none;
+    outline: none;
+    background-color: rgb(3, 72, 129);
+    color: white;
+    cursor:pointer;
+    border-radius: 4px;
+    font-size:20px ;
+    display:block;
+    margin: 0 auto;
+transition:0.2s all ;
+}
+.table p{
+    text-align: center;
+    font-size: 20px;
+    color: black;   
+}
+/* chef section */
+
+.chef-heading{
+    text-align: center;
+    font-size: 30px;
+    color: green;
+    text-shadow:3px 3px 3px red;
+}
+  .givenchef{
+     display: grid;
+     grid-template-columns: repeat(3, 1fr);
+     grid-column-gap: 20px;
+     grid-row-gap: 30;
+     padding :30px 20px;
+ }
+ .chef img{
+    width: 100%;
+    cursor: pointer;
+    height: 300px;
+     object-fit: cover;
+    transition:0.2s ease;
+    margin-top: 10px;
+ }
+ .chef img:hover{
+    transform: scale(1.04);
+ }
+ .name{
+    font-size: 20px;
+    padding: 5px;
+    text-align: center;
+    text-shadow: 1px 1px 1px yellowgreen;
+ }
+
+
+/* extra css i am doing*/
+ .hero {
+    height: 60vh;
+    background: linear-gradient(rgba(158, 214, 212, 0.6), rgba(0, 0, 0, 0.6)), url('../images/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+    margin-top:px;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+}
+
+.menu-section {
+    padding: 80px 0;
+}
+
+.menu-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: var(--primary-color);
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.menu-section h2::after {
+    content: '';
+    position: absolute;
+    width: 100px;
+    height: 3px;
+    background: var(--secondary-color);
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.category-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.category-btn {
+    padding: 10px 20px;
+    background: var(--white);
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.category-btn:hover,
+.category-btn.active {
+    background: var(--primary-color);
+    color: var(--white);
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 20px;
+}
+
+#view-menu{
+    margin:30x 0;
+}
+.View-btn{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 260px;        /* button width */
+    height: 70px;        /* button height */
+
+    background-color: #2e7d32;
+    color: #ffffff;
+    font-size: 24px;     /* text bada */
+    font-weight: bold;
+
+    text-decoration: none;
+    border-radius: 12px;
+    border: 3px solid #1b5e20;
+    cursor: pointer;
+}
+
+.view-btn:hover{
+    background-color: #1b5e20;
+    transform: scale(1.05);   /* thoda zoom effect */
+}
+
+
+/* Contact Section */
+.contact {
+    background:rgba(158, 214, 212, 0.6);
+    color: var(--white);
+    padding: 80px 0;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.contact h2::after {
+    content: '';
+    position: absolute;
+    width: 100px;
+    height: 3px;
+    background: var(--secondary-color);
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.contact-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.contact-info div {
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.contact-info div:hover {
+    transform: translateY(-5px);
+}
+
+.contact-info i {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: var(--secondary-color);
+}
+
+.social-links {
+    margin-top: 30px;
+}
+
+.social-links a {
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    margin: 0 10px;
+    color: var(--white);
+    font-size: 1.5rem;
+    line-height: 50px;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    background: var(--secondary-color);
+    color: var(--primary-color);
+    transform: translateY(-5px);
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    header .logo {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    header .logo img {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+    
+    .hero-content p {
+        font-size: 1.2rem;
+    }
+    
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+}
