@@ -148,7 +148,7 @@ transition:0.2s all ;
 .item button:hover{
     transform:scale(1.08);
 }
-@media screen and(max-width:100px){
+@media screen and (max-width:768px){
     .items{
          grid-template-columns: repeat(2,1fr);
     } 
@@ -324,7 +324,7 @@ transition:0.2s all ;
     cursor: pointer;
 }
 
-.view-btn:hover{
+.View-btn:hover{
     background-color: #1b5e20;
     transform: scale(1.05);   /* thoda zoom effect */
 }
@@ -440,5 +440,51 @@ footer {
     
     .menu-grid {
         grid-template-columns: 1fr;
+    }
+}
+
+
+@media screen and (max-width:768px){
+
+    .logo{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .logo img{
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    h1{
+        font-size: 30px;
+    }
+
+    nav ul li{
+        display:block;
+        text-align:center;
+        padding:12px;
+    }
+
+    .food-container{
+        grid-template-columns:1fr;
+        margin-left:0;
+        justify-items:center;
+    }
+
+    .items{
+        grid-template-columns:1fr;
+    }
+
+    .hello img{
+        height:250px;
+    }
+
+    .Noodles{
+        font-size:28px;
+    }
+
+    .contact-info{
+        grid-template-columns:1fr;
     }
 }

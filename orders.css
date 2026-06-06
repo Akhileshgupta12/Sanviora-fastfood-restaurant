@@ -132,3 +132,76 @@ body {
 .btn:hover {
     opacity: 0.9;
 }
+
+@media (max-width:768px){
+
+    .logo{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .logo img{
+        width: 80px;
+        height: 80px;
+        margin-right: 0;
+    }
+
+    h1{
+        font-size: 30px;
+    }
+
+    .orders-container h1{
+        font-size: 28px;
+    }
+
+    .subtitle{
+        font-size: 14px;
+    }
+
+    .order-boxes{
+        grid-template-columns: 1fr;
+    }
+
+    .order-box{
+        padding: 20px 15px;
+    }
+
+    .order-box img{
+        width: 70px;
+    }
+
+    .btn{
+        width: 100%;
+    }
+}
+
+.footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:30px 20px;
+    margin-top:40px;
+}
+
+.footer h3{
+    margin-bottom:10px;
+}
+
+.footer p{
+    margin:5px 0;
+}
+
+.footer-social a{
+    color:#f7c35f;
+    text-decoration:none;
+    margin:0 5px;
+}
+
+.footer-social a:hover{
+    text-decoration:underline;
+}
+
+.copyright{
+    margin-top:15px;
+    font-size:14px;
+}

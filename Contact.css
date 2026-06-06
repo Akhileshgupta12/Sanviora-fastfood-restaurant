@@ -24,7 +24,7 @@
     text-align: center;
     color: green;
     padding: 20px;
-    font-size: 50px;
+    font-size: 40px;
     text-shadow: 2px 2px 2px  rgb(248, 102, 102);
 }
 
@@ -157,18 +157,49 @@
     transform: scale(1.1);
 }
 
-/* RESPONSIVE */
-@media (max-width: 768px){
+/* RESPONSIVE */@media (max-width: 768px){
+
     .navbar{
-        padding: 15px 30px;
+        padding: 15px 20px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar nav{
+        margin-top: 10px;
+    }
+
+    .navbar nav a{
+        display: block;
+        margin: 10px 0;
+    }
+
+    .logo h1{
+        font-size: 28px;
+    }
+
+    .logo img{
+        width: 80px;
+        height: 80px;
     }
 
     .contact h1{
         font-size: 32px;
     }
 
+    .card{
+        width: 90%;
+    }
+
     .order-platforms{
         flex-direction: column;
         gap: 20px;
     }
+
+    .order-platforms img{
+        width: 120px;
+    }
 }
+
+
+

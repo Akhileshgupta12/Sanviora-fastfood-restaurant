@@ -59,7 +59,8 @@ h2{
     gap: 40px; /* Boxes ke beech gap */
     justify-content: center; /* Center me rakhne ke liye */
     margin-top: 25px;
-    margin-left: 150px;
+    padding: 0 20px;
+
 }
 
 .food-box {
@@ -148,7 +149,7 @@ transition:0.2s all ;
 .item button:hover{
     transform:scale(1.08);
 }
-@media screen and(max-width:100px){
+@media screen and (max-width:100px){
     .items{
          grid-template-columns: repeat(2,1fr);
     } 
@@ -440,5 +441,41 @@ footer {
     
     .menu-grid {
         grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width:768px){
+
+    .food-container{
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .food-box{
+        width: 90%;
+        max-width: 300px;
+    }
+
+    .logo{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .logo img{
+        width: 80px;
+        height: 80px;
+        margin-right: 0;
+    }
+
+    h1{
+        font-size: 30px;
+    }
+
+    .hero-content h2{
+        font-size: 2rem;
+    }
+
+    .hero-content p{
+        font-size: 1rem;
     }
 }
